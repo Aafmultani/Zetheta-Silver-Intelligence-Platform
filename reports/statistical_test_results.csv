@@ -1,0 +1,2 @@
+Comparison,Observations,Newey_West_Lag,Mean_Loss_Difference,DM_Statistic,P_Value
+ARIMA_vs_Naive_Baseline,1038,6,0.00019545238242182965,0.9917886890449465,0.3213006164293266

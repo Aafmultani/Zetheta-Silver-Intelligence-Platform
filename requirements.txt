@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+plotly
+prophet
+scipy
+scikit-learn
+statsmodels
+streamlit
+tensorflow
+xgboost
+yfinance
+joblib
