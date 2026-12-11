@@ -303,3 +303,34 @@ https://github.com/Aafmultani/Zetheta-Silver-Intelligence-Platform
 ---
 
 *Developed as an academic project exploring data-driven commodity price forecasting and virtual trading analytics.*
+
+---
+
+---
+---
+
+## 16. Dashboard Screenshots
+
+### Market Overview
+![Market Overview](screenshots/market_overview.png)
+
+### Price Forecast
+![Price Forecast](screenshots/price_forecast.png)
+
+### Model Performance
+![Model Performance](screenshots/model_performance.png)
+
+### Trading Portfolio
+![Trading Portfolio](screenshots/trading_portfolio.png)
+
+### Trading Performance Report
+![Trading Performance Report](screenshots/trading_performance_report.png)
+
+### Risk Analysis
+![Risk Analysis](screenshots/risk_analysis.png)
+
+### Portfolio Analytics
+![Portfolio Analytics](screenshots/portfolio_analytics.png)
+
+### Market Intelligence
+![Market Intelligence](screenshots/market_intelligence.png)
